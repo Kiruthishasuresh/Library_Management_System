@@ -1,0 +1,12 @@
+create table Author_tbl(Author_code Number(5) primary key,Author_name varchar2(20) not null ,Contact_no Number(10));
+
+insert into Author_tbl values(1,'RobinSharma',8800799224);
+insert into Author_tbl values(2,'R.K.Narayan',9971935000);
+insert into Author_tbl values(3,'Paulo Coelho',1234567890);
+
+create table book_tbl(ISBN Varchar2(10) primary key ,Book_Title Varchar2(20) not null,Book_Type Char(1) check (book_type in('G','T')),Author_code Number(5) not null references author_tbl(author_code),Book_cost Number(8,2) not null);
+
+select * from author_tbl where author_name=?
+
+select * from author_tbl where author_code=?
+S
