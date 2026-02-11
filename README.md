@@ -12,9 +12,11 @@ Structure of the Project:
 
 Output:
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/cce66782-d729-4443-95dc-7e0d854c9e98" width="750"/> </p>
-
 <p align="center"> <img src="https://github.com/user-attachments/assets/f2ce02d7-dc49-4235-a1c2-b735e675cba6" width="750"/> </p>
+
+<p align="center"><img src="https://github.com/user-attachments/assets/587d3fa1-8a37-4448-b698-55136a6f15c7" width="900"/></p>
+
+<p align="center"> <img src="https://github.com/user-attachments/assets/cce66782-d729-4443-95dc-7e0d854c9e98" width="750"/> </p>
 
 <p align="center"> <img src="https://github.com/user-attachments/assets/b72f2c17-6eef-4d50-b144-a8cc8eb2b04d" width="750"/> </p>
 
